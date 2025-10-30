@@ -133,3 +133,12 @@ EMAIL_USE_TLS = True                 # Use TLS encryption
 EMAIL_HOST_USER ='emergencybloodalert@gmail.com'
 EMAIL_HOST_PASSWORD ='chliyekrnriadluk'
 DEFAULT_FROM_EMAIL = EMAIL_HOST_USER
+
+
+
+import os
+
+SECRET_KEY = os.environ.get('SECRET_KEY', 'fallback-secret-key')
+DEBUG = os.environ.get('DEBUG', 'False') == 'True'
+ALLOWED_HOSTS = os.environ.get('ALLOWED_HOSTS', '').split(',')
+
