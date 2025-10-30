@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-3lyqj7cxhw@vxu_sl+et(6!wk5$-fr=n!xw1cg4k*6d_r5wy&f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['blood-bank-fetcher-management-sysytem.onrender.com', 'localhost', '127.0.0.1']
 
 
 # Application definition
